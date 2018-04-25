@@ -1,4 +1,5 @@
 #**Difference between Thread Sleep,Wait and yield**
+## 
 I found this link helpful (which references this post). It puts the difference between sleep(), wait(), and yield() in human terms. (in case the links ever go dead I've included the post below with additional markup)
 
 It all eventually makes its way down to the OS’s scheduler, which hands out timeslices to processes and threads.
